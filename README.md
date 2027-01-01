@@ -12,11 +12,11 @@ Turn a detailed order-level dataset into an interactive reporting workbook that 
 - **PivotTables** — summarising and grouping order data
 - **PivotCharts** — visualising aggregated results
 - **Slicers** — interactive filtering of dashboard views
-- **Power Query** — data preparation (see the workbook's applied query steps)
+- **Power Query** — data preparation (describe only the transformation steps you can demonstrate in the workbook)
 
 ## Workbook structure
 
-The workbook contains the following worksheets:
+The inspected workbook contains these worksheets:
 
 | Worksheet | Purpose |
 |---|---|
@@ -27,21 +27,24 @@ The workbook contains the following worksheets:
 | `ORDERS` | Order-level source data |
 | `Sheet4` | Supporting worksheet |
 
-The source-data worksheet contains approximately 51,290 data rows (plus its header). The workbook includes PivotTables, charts and slicer controls.
+The `ORDERS` sheet contains approximately 51,290 data rows plus a header. The workbook package includes PivotTables, charts and slicer components.
 
 ## How to explore
 
-1. Download and open the Excel workbook from the **Dashboard** folder.
-2. Enable editing if Excel opens the file in Protected View and the file is trusted.
-3. Start with `Sales_DashBoard` and review the KPI cards and charts.
-4. Use the available slicers to filter the dashboard.
-5. Review the supporting PivotTables and `PATTERNS & TRENDS` worksheet to understand the summaries behind the visuals.
+Once the Excel workbook has been added to the **Dashboard** folder:
+
+1. Download and open it in Microsoft Excel.
+2. Start with `Sales_DashBoard` and review the KPI cards and charts.
+3. Use the available slicers to filter the dashboard.
+4. Review the supporting PivotTables and `PATTERNS & TRENDS` worksheet to understand the summaries behind the visuals.
 
 ## Repository contents
 
-- `Dashboard/` — Excel dashboard workbook
 - `Documentation/` — project notes and interview walkthrough
-- `Screenshots/` — dashboard preview images (to be added)
+- `Dashboard/` — intended location for the Excel workbook
+- `Screenshots/` — intended location for dashboard preview images
+
+**Workbook upload status:** The original workbook has been inspected, but its binary file has not yet been committed. The current GitHub connection supports text-file commits but does not expose a direct binary-file upload action. Add `Superstore Dashboard Excel.xlsx` to the `Dashboard/` folder to complete the repository.
 
 ## Key learning outcomes
 
@@ -49,11 +52,11 @@ The source-data worksheet contains approximately 51,290 data rows (plus its head
 - Summarising transactional data with PivotTables
 - Presenting KPIs and trends visually
 - Building an interactive dashboard experience with slicers
-- Communicating analytical findings in a business-friendly way
+- Communicating analytical information through a dashboard
 
 ## Notes
 
-This repository documents the Excel project. The exact business conclusions and numerical insights should be read directly from the workbook rather than assumed from the project title. Please use the workbook as the source of truth for values and interpretations.
+The exact business conclusions and numerical insights should be read directly from the workbook rather than assumed from the project title. Use the workbook as the source of truth for values and interpretations.
 
 ## Author
 
